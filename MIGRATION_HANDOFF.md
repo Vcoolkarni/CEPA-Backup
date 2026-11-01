@@ -3,8 +3,12 @@
 **Do not rely on GitHub as the sole backup yet.** The connected GitHub account
 is `Vcoolkarni`, but `Vcoolkarni/CEPA` returned 404 and was absent from its
 accessible repository list. No private repository URL, remote push, branch
-on GitHub, or uploaded LFS object can be claimed. The local branch/commit are
-recorded after the local commit is created. Do not make a repository public.
+on GitHub, or uploaded LFS object can be claimed. The local repository is on
+branch `main`; its initial commit is
+`2d55d4714c46d5e6dcb2fb6abfa8a1806545ed5a`. There is **no remote**.
+The verified handoff state is tagged `cepa-migration-handoff-2026-11-01`; use
+`git rev-parse HEAD` after cloning for the exact local tip. Do not make a
+repository public.
 
 ## Source tree
 
@@ -17,9 +21,10 @@ hardware firmware exists in the inspected project.
 
 ## Included versus separate
 
-The local Git candidate includes Backend/Flutter/OnionAI source and tests,
+The local Git commit includes Backend/Flutter/OnionAI source and tests,
 Flutter app assets and licenses, SQL migrations, placeholder environment
-examples, plant-research code and high-level reports, and these docs. It
+examples, plant-research code, curation scripts/metadata (not images), and
+these docs. It
 excludes virtual environments, builds/APKs, caches, generated reports,
 personal scans, private Firebase Android config, original/extracted datasets,
 curation review media, all checkpoints, and local inventory. This is a
@@ -74,5 +79,6 @@ sensor reading were verified.
 Before a push: confirm a **private** `Vcoolkarni/CEPA` repository exists and
 is accessible; inspect the staged file list/content and Git visibility; then
 push and verify the remote commit/branch. Until that happens, repository URL
-and remote commit hash remain **unavailable**. See
+and remote commit hash remain **unavailable**. No Git LFS files were committed:
+trained-weight redistribution rights were not established. See
 `migration/SECURITY_AUDIT.md` for identified exclusions and risk checks.

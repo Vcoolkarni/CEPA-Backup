@@ -1,4 +1,10 @@
-# CEPA source-control preparation (no repository created or published)
+# Historical pre-Git preparation — see MIGRATION_HANDOFF.md
+
+This older note predates the local monorepo initialization. The root now has
+an audited local `main` commit, but **no remote or GitHub push**. Follow
+`MIGRATION_HANDOFF.md` and `migration/SECURITY_AUDIT.md` for current status.
+
+# CEPA source-control preparation (historical)
 
 The root, Backend, Flutter, and OnionAI folders are not Git checkouts. Nothing was initialized, committed, pushed, or uploaded.
 

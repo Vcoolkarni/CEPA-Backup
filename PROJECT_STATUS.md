@@ -12,7 +12,7 @@
 | Plant-disease model | Experimental only | Binary source-label research baseline; not field-capable or four-class validated. |
 | Plant-disease dataset | Blocked for training | Zero expert-confirmed training examples; rights/identity gates remain. |
 | ESP8266 firmware | Missing from workspace | No `.ino` or hardware source found; request separately. |
-| Private GitHub monorepo | Local preparation only | `Vcoolkarni/CEPA` returned 404 for connected account; no push verified. |
+| Private GitHub monorepo | Local initial commit only | `main` at `2d55d4714c46d5e6dcb2fb6abfa8a1806545ed5a`; `Vcoolkarni/CEPA` returned 404; no remote/push. |
 
 Do not mark any pending item complete without direct verification. The
 generated `migration/LOCAL_INVENTORY.csv` is a local 70,000+ file transfer

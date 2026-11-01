@@ -27,10 +27,15 @@ recorded here.
   redistribution. Transfer privately until the dataset/model terms are
   established. Git LFS 3.7.1 is installed and could be used for **approved**
   weights later; it is not a reason to bypass rights review.
-- The current project root is not yet a Git checkout. Before any initial
-  commit or push, inspect `git status --short`, `git diff --cached --name-only`,
-  `git diff --cached --check`, and a staged content scan. Never force-add an
-  ignored private file merely to make a repository appear complete.
+- The root is now a local Git checkout. The initial 236-file staging review
+  found zero forbidden model/archive/APK/credential/personal-image paths and
+  no staged file above 10 MB. Secret-pattern hits were placeholder URLs in
+  `.env.example`/tests/docs; the Firebase client API key was identified in
+  `firebase_options.dart` (not an admin secret). Existing source/font files
+  caused whitespace warnings in `git diff --cached --check`; they were not
+  rewritten merely for migration. Re-run staged-list/content checks before
+  any future push. Never force-add ignored private files merely to make a
+  repository appear complete.
 
 Outstanding blocker: the connected account can access `Vcoolkarni` but
 `Vcoolkarni/CEPA` returned 404 and was absent from the repository listing.

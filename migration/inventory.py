@@ -56,6 +56,8 @@ def main() -> None:
             if path == OUT or ".git" in path.parts:
                 continue
             rel = path.relative_to(ROOT)
+            if rel.parts[:2] == ("migration", "private"):
+                continue  # Generated transfer bundle; its own hash is in the handoff.
             purpose, handling, required, sensitive = classify(rel)
             try:
                 size = path.stat().st_size
