@@ -1,0 +1,15 @@
+{
+  "queue_group_counts": {
+    "main": 697,
+    "mixed-format": 14,
+    "recoverability": 244
+  },
+  "review_rows": 1035,
+  "unique_groups": 955,
+  "recoverability_kind_counts": {
+    "polygon-only": 61,
+    "empty-only": 183
+  },
+  "recoverability_contact_sheets": 12,
+  "automatic_approvals": 0
+}

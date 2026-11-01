@@ -1,0 +1,7 @@
+# Versions from the working local environment. Install appropriate torch/torchvision
+# builds for the destination OS/device in advance; no install happens at demo runtime.
+ultralytics==8.4.144
+numpy==2.5.2
+opencv-python==5.0.0.93
+torch==2.14.0
+torchvision==0.29.0

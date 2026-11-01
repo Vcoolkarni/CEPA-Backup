@@ -1,0 +1,482 @@
+[
+  {
+    "image_id": "G2bac19445b50",
+    "primary_class": "Botrytis Leaf Blight",
+    "pilot_category": "conflicting annotations",
+    "severity": "critical",
+    "queue": "main",
+    "issue_counts": {
+      "conflicting_class_assignments": 1,
+      "same_class_overlap": 7
+    },
+    "source_ids": [
+      "1-31-_jpg",
+      "bblight_67_jpg"
+    ],
+    "original": "/batch_original/G2bac19445b50.jpg",
+    "annotated": "/annotated/G2bac19445b50.jpg",
+    "class_rows": [
+      {
+        "class_id": "0",
+        "disease_class": "Botrytis Leaf Blight"
+      },
+      {
+        "class_id": "5",
+        "disease_class": "Stemphylium Leaf Blight"
+      }
+    ]
+  },
+  {
+    "image_id": "G4a057181def9",
+    "primary_class": "Botrytis Leaf Blight",
+    "pilot_category": "overlapping boxes",
+    "severity": "high",
+    "queue": "main",
+    "issue_counts": {
+      "large_box": 1,
+      "same_class_overlap": 1,
+      "small_box": 1
+    },
+    "source_ids": [
+      "bblight_12_jpeg",
+      "bblight_4_jpg"
+    ],
+    "original": "/batch_original/G4a057181def9.jpg",
+    "annotated": "/annotated/G4a057181def9.jpg",
+    "class_rows": [
+      {
+        "class_id": "0",
+        "disease_class": "Botrytis Leaf Blight"
+      }
+    ]
+  },
+  {
+    "image_id": "G8889ea657ed8",
+    "primary_class": "Botrytis Leaf Blight",
+    "pilot_category": "oversized boxes",
+    "severity": "high",
+    "queue": "main",
+    "issue_counts": {
+      "large_box": 1
+    },
+    "source_ids": [
+      "bblight_23_jpg"
+    ],
+    "original": "/batch_original/G8889ea657ed8.jpg",
+    "annotated": "/annotated/G8889ea657ed8.jpg",
+    "class_rows": [
+      {
+        "class_id": "0",
+        "disease_class": "Botrytis Leaf Blight"
+      }
+    ]
+  },
+  {
+    "image_id": "Gf4acdda757e2",
+    "primary_class": "Botrytis Leaf Blight",
+    "pilot_category": "tiny boxes",
+    "severity": "high",
+    "queue": "main",
+    "issue_counts": {
+      "large_box": 2,
+      "small_box": 8
+    },
+    "source_ids": [
+      "bblight_44_jpg",
+      "bblight_6_jpg"
+    ],
+    "original": "/batch_original/Gf4acdda757e2.jpg",
+    "annotated": "/annotated/Gf4acdda757e2.jpg",
+    "class_rows": [
+      {
+        "class_id": "0",
+        "disease_class": "Botrytis Leaf Blight"
+      }
+    ]
+  },
+  {
+    "image_id": "G9a049e99ea26",
+    "primary_class": "Botrytis Leaf Blight",
+    "pilot_category": "poor image quality",
+    "severity": "high",
+    "queue": "main",
+    "issue_counts": {
+      "blur_proxy": 1,
+      "large_box": 1,
+      "symptoms_may_be_unclear": 1
+    },
+    "source_ids": [
+      "bblight_59_jpg"
+    ],
+    "original": "/batch_original/G9a049e99ea26.jpg",
+    "annotated": "/annotated/G9a049e99ea26.jpg",
+    "class_rows": [
+      {
+        "class_id": "0",
+        "disease_class": "Botrytis Leaf Blight"
+      }
+    ]
+  },
+  {
+    "image_id": "G7ee6b0765896",
+    "primary_class": "Downy Mildew",
+    "pilot_category": "conflicting annotations",
+    "severity": "critical",
+    "queue": "main",
+    "issue_counts": {
+      "conflicting_class_assignments": 1,
+      "very_high_same_class_overlap": 1
+    },
+    "source_ids": [
+      "18_jpg",
+      "35_jpeg",
+      "70_jpeg"
+    ],
+    "original": "/batch_original/G7ee6b0765896.jpg",
+    "annotated": "/annotated/G7ee6b0765896.jpg",
+    "class_rows": [
+      {
+        "class_id": "1",
+        "disease_class": "Downy Mildew"
+      },
+      {
+        "class_id": "2",
+        "disease_class": "Healthy"
+      }
+    ]
+  },
+  {
+    "image_id": "Ge61325c961a3",
+    "primary_class": "Downy Mildew",
+    "pilot_category": "overlapping boxes",
+    "severity": "high",
+    "queue": "main",
+    "issue_counts": {
+      "same_class_overlap": 1,
+      "very_high_same_class_overlap": 1
+    },
+    "source_ids": [
+      "2_jpg",
+      "63_jpeg"
+    ],
+    "original": "/batch_original/Ge61325c961a3.jpg",
+    "annotated": "/annotated/Ge61325c961a3.jpg",
+    "class_rows": [
+      {
+        "class_id": "1",
+        "disease_class": "Downy Mildew"
+      }
+    ]
+  },
+  {
+    "image_id": "Ge0f956943f81",
+    "primary_class": "Downy Mildew",
+    "pilot_category": "oversized boxes",
+    "severity": "high",
+    "queue": "main",
+    "issue_counts": {
+      "large_box": 1,
+      "minor_coordinate_overflow": 1
+    },
+    "source_ids": [
+      "26_jpeg"
+    ],
+    "original": "/batch_original/Ge0f956943f81.jpg",
+    "annotated": "/annotated/Ge0f956943f81.jpg",
+    "class_rows": [
+      {
+        "class_id": "1",
+        "disease_class": "Downy Mildew"
+      }
+    ]
+  },
+  {
+    "image_id": "G3a8cbd8f6139",
+    "primary_class": "Downy Mildew",
+    "pilot_category": "tiny boxes",
+    "severity": "high",
+    "queue": "main",
+    "issue_counts": {
+      "same_class_overlap": 4,
+      "small_box": 1,
+      "very_high_same_class_overlap": 1
+    },
+    "source_ids": [
+      "15_jpg",
+      "66_jpeg"
+    ],
+    "original": "/batch_original/G3a8cbd8f6139.jpg",
+    "annotated": "/annotated/G3a8cbd8f6139.jpg",
+    "class_rows": [
+      {
+        "class_id": "1",
+        "disease_class": "Downy Mildew"
+      }
+    ]
+  },
+  {
+    "image_id": "Ga3af093d8233",
+    "primary_class": "Downy Mildew",
+    "pilot_category": "poor image quality",
+    "severity": "moderate",
+    "queue": "main",
+    "issue_counts": {
+      "blur_proxy": 1,
+      "low_resolution": 1,
+      "minor_coordinate_overflow": 1,
+      "symptoms_may_be_unclear": 1
+    },
+    "source_ids": [
+      "28_jpeg"
+    ],
+    "original": "/batch_original/Ga3af093d8233.jpg",
+    "annotated": "/annotated/Ga3af093d8233.jpg",
+    "class_rows": [
+      {
+        "class_id": "1",
+        "disease_class": "Downy Mildew"
+      }
+    ]
+  },
+  {
+    "image_id": "G92e1139111b8",
+    "primary_class": "Purple Blotch",
+    "pilot_category": "conflicting annotations",
+    "severity": "critical",
+    "queue": "main",
+    "issue_counts": {
+      "conflicting_class_assignments": 1,
+      "mixed_detection_polygon_format": 1,
+      "polygon_annotation_rows": 1,
+      "small_box": 2
+    },
+    "source_ids": [
+      "2-33-_png",
+      "3-64-_png"
+    ],
+    "original": "/batch_original/G92e1139111b8.jpg",
+    "annotated": "/annotated/G92e1139111b8.jpg",
+    "class_rows": [
+      {
+        "class_id": "3",
+        "disease_class": "Purple Blotch"
+      }
+    ]
+  },
+  {
+    "image_id": "G53303fb89425",
+    "primary_class": "Purple Blotch",
+    "pilot_category": "overlapping boxes",
+    "severity": "high",
+    "queue": "main",
+    "issue_counts": {
+      "large_box": 2,
+      "same_class_overlap": 1
+    },
+    "source_ids": [
+      "blotch_66_jpg"
+    ],
+    "original": "/batch_original/G53303fb89425.jpg",
+    "annotated": "/annotated/G53303fb89425.jpg",
+    "class_rows": [
+      {
+        "class_id": "3",
+        "disease_class": "Purple Blotch"
+      }
+    ]
+  },
+  {
+    "image_id": "G5d2639bd632a",
+    "primary_class": "Purple Blotch",
+    "pilot_category": "oversized boxes",
+    "severity": "high",
+    "queue": "main",
+    "issue_counts": {
+      "large_box": 2,
+      "small_box": 7
+    },
+    "source_ids": [
+      "3-50-_png",
+      "3-79-_jpg",
+      "blotch_16_jpg",
+      "blotch_2_jpeg",
+      "p-106-_png"
+    ],
+    "original": "/batch_original/G5d2639bd632a.jpg",
+    "annotated": "/annotated/G5d2639bd632a.jpg",
+    "class_rows": [
+      {
+        "class_id": "3",
+        "disease_class": "Purple Blotch"
+      }
+    ]
+  },
+  {
+    "image_id": "G940ce95414bf",
+    "primary_class": "Purple Blotch",
+    "pilot_category": "tiny boxes",
+    "severity": "high",
+    "queue": "main",
+    "issue_counts": {
+      "large_box": 1,
+      "small_box": 3
+    },
+    "source_ids": [
+      "3-2-_jpeg",
+      "blotch_64_jpg"
+    ],
+    "original": "/batch_original/G940ce95414bf.jpg",
+    "annotated": "/annotated/G940ce95414bf.jpg",
+    "class_rows": [
+      {
+        "class_id": "3",
+        "disease_class": "Purple Blotch"
+      }
+    ]
+  },
+  {
+    "image_id": "G0820ca4db31b",
+    "primary_class": "Purple Blotch",
+    "pilot_category": "apparently clean box geometry",
+    "severity": "moderate",
+    "queue": "main",
+    "issue_counts": {
+      "blur_proxy": 1,
+      "low_resolution": 1,
+      "symptoms_may_be_unclear": 1
+    },
+    "source_ids": [
+      "blotch_3_jpeg"
+    ],
+    "original": "/batch_original/G0820ca4db31b.jpg",
+    "annotated": "/annotated/G0820ca4db31b.jpg",
+    "class_rows": [
+      {
+        "class_id": "3",
+        "disease_class": "Purple Blotch"
+      }
+    ]
+  },
+  {
+    "image_id": "G261a17840b16",
+    "primary_class": "Stemphylium Leaf Blight",
+    "pilot_category": "conflicting annotations",
+    "severity": "critical",
+    "queue": "main",
+    "issue_counts": {
+      "conflicting_class_assignments": 1,
+      "polygon_annotation_rows": 1
+    },
+    "source_ids": [
+      "p-11-_jpg",
+      "xblight_75_jpg"
+    ],
+    "original": "/batch_original/G261a17840b16.jpg",
+    "annotated": "/annotated/G261a17840b16.jpg",
+    "class_rows": [
+      {
+        "class_id": "2",
+        "disease_class": "Healthy"
+      },
+      {
+        "class_id": "5",
+        "disease_class": "Stemphylium Leaf Blight"
+      },
+      {
+        "class_id": "6",
+        "disease_class": "Xanthomonas Leaf Blight"
+      }
+    ]
+  },
+  {
+    "image_id": "G1ad959e94e66",
+    "primary_class": "Stemphylium Leaf Blight",
+    "pilot_category": "poor image quality",
+    "severity": "moderate",
+    "queue": "main",
+    "issue_counts": {
+      "blur_proxy": 1,
+      "low_resolution": 1,
+      "symptoms_may_be_unclear": 1
+    },
+    "source_ids": [
+      "s-1-_jpg"
+    ],
+    "original": "/batch_original/G1ad959e94e66.jpg",
+    "annotated": "/annotated/G1ad959e94e66.jpg",
+    "class_rows": [
+      {
+        "class_id": "5",
+        "disease_class": "Stemphylium Leaf Blight"
+      }
+    ]
+  },
+  {
+    "image_id": "G29babb7c1615",
+    "primary_class": "Stemphylium Leaf Blight",
+    "pilot_category": "oversized boxes",
+    "severity": "high",
+    "queue": "main",
+    "issue_counts": {
+      "large_box": 1
+    },
+    "source_ids": [
+      "1-22-_png"
+    ],
+    "original": "/batch_original/G29babb7c1615.jpg",
+    "annotated": "/annotated/G29babb7c1615.jpg",
+    "class_rows": [
+      {
+        "class_id": "5",
+        "disease_class": "Stemphylium Leaf Blight"
+      }
+    ]
+  },
+  {
+    "image_id": "G3f3483e7f967",
+    "primary_class": "Stemphylium Leaf Blight",
+    "pilot_category": "tiny boxes",
+    "severity": "moderate",
+    "queue": "mixed-format",
+    "issue_counts": {
+      "mixed_detection_polygon_format": 1,
+      "polygon_annotation_rows": 2,
+      "small_box": 4
+    },
+    "source_ids": [
+      "1-40-_png",
+      "s-39-_png"
+    ],
+    "original": "/batch_original/G3f3483e7f967.jpg",
+    "annotated": "/annotated/G3f3483e7f967.jpg",
+    "class_rows": [
+      {
+        "class_id": "5",
+        "disease_class": "Stemphylium Leaf Blight"
+      }
+    ]
+  },
+  {
+    "image_id": "G2519109cdae3",
+    "primary_class": "Stemphylium Leaf Blight",
+    "pilot_category": "apparently clean box geometry",
+    "severity": "high",
+    "queue": "main",
+    "issue_counts": {
+      "poor_illumination_proxy": 1,
+      "severe_image_quality_proxy": 1,
+      "symptoms_may_be_unclear": 1
+    },
+    "source_ids": [
+      "1-28-_png"
+    ],
+    "original": "/batch_original/G2519109cdae3.jpg",
+    "annotated": "/annotated/G2519109cdae3.jpg",
+    "class_rows": [
+      {
+        "class_id": "5",
+        "disease_class": "Stemphylium Leaf Blight"
+      }
+    ]
+  }
+]

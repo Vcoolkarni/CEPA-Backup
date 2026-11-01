@@ -1,0 +1,17 @@
+{
+  "local_representatives": 955,
+  "cold_raw_rows": 815,
+  "cold_class_rows": {
+    "healthy": 426,
+    "Stemphylium leaf blight and Colletotrichum leaf blight": 90,
+    "purple blotch": 18,
+    "Iris yellow virus": 281
+  },
+  "cold_exact_duplicates": 2,
+  "cold_near_duplicates": 0,
+  "cold_unmatched": 813,
+  "cold_priority_purple_unmatched": 18,
+  "cold_local_exact": 0,
+  "cold_local_near": 0,
+  "shard_sha256": "37a5646dad707ff853fc99d659764c0d4deae9d5dfd7db5cd0eebb18ef2154ed"
+}

@@ -1,0 +1,24 @@
+{
+  "unique_groups": 711,
+  "strict_format_groups": 697,
+  "mixed_format_extra_groups": 14,
+  "audit_report_format_valid_groups": 699,
+  "selection_discrepancy_requires_reconciliation": true,
+  "csv_rows": 791,
+  "class_group_counts": {
+    "Botrytis Leaf Blight": 70,
+    "Downy Mildew": 54,
+    "Healthy": 131,
+    "Purple Blotch": 232,
+    "Rust": 69,
+    "Stemphylium Leaf Blight": 175,
+    "Xanthomonas Leaf Blight": 60
+  },
+  "contact_sheets": 36,
+  "annotated_images": 711,
+  "auto_approved": 0,
+  "source_zip_sha256": {
+    "app_onion_disease.zip": "a844d7486a5e9213aaa30d303cee207be9ea66a5988a376b1bd71b069250e077",
+    "school_onion_disease.zip": "82636bfbd50485d73237a3490adfd349b3938fc9023fd7501c5af8ea83934a73"
+  }
+}

@@ -1,0 +1,10 @@
+# PROVISIONAL ONLY — NOT TRAINING READY: disease identities and upstream rights unverified
+path: ./provisional_yolo
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: Botrytis Leaf Blight
+  1: Downy Mildew
+  2: Purple Blotch
+  3: Stemphylium Leaf Blight

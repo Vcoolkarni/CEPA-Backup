@@ -1,0 +1,18 @@
+# Data needed before plant-disease classification training
+
+The current verified four-class set is **not training-ready**. COLD contributes 18 Purple Blotch *image-level candidates* and no unambiguous Botrytis, Downy or Stemphylium positives. Existing CEPA staged disease labels are structurally plausible but unverified. A planning target is **at least 1,500 genuinely distinct, usable, independently reviewed original images overall**, with adequate positives and negatives for every class; this is a floor, not a performance guarantee. The count after expert review may be far below the number of files.
+
+| Disease | Current unambiguous COLD candidate positives | Existing CEPA provisional staged groups (unverified) | Initial collection/review target* |
+| --- | ---: | ---: | --- |
+| Botrytis Leaf Blight | 0 | 11 | 400–500 verified independent positive captures |
+| Downy Mildew | 0 | 1 | 400–500 verified independent positive captures |
+| Purple Blotch | 18 | 98 | 300–400 verified independent positive captures |
+| Stemphylium Leaf Blight | 0; 90 COLD composite images held | 80 | 300–400 verified independent positive captures |
+
+*These ranges are **planning quotas**, not published sample-complexity thresholds or a promise of accuracy. A learning curve and held-out-site evaluation may justify more. Multi-label photographs may count as a positive for more than one class, but count each original only once in the 1,500-image total. The sum of class positives therefore need not equal the distinct-image count. Acquire additional reviewed healthy, other-disease and look-alike/mechanical/nutrient-stress images, initially several hundred independent captures, to measure false positives and abstention. Do not label unreviewed `no target box` images as healthy or verified absent.*
+
+For each disease, reserve roughly **50–100 independently captured positive examples in an unseen-site/date/device test set** and at least **30–50 separate validation positives**, if the class-specific pool allows. These are evaluation-planning ranges, not magic minima; if a class cannot supply them after grouping, collect more before reporting its performance. Include mild/severe disease, different seasons, cultivars, sites, phones, illumination, leaf scale and backgrounds. Include actual multi-plant field scenes, not only cropped leaves. Record whether each image is a single leaf, whole plant or multi-plant scene. A model evaluated only on 256-pixel COLD leaf crops cannot be claimed to work on multi-plant phone photos.
+
+Every accepted positive needs: source and rights evidence; original/capture grouping; image-level diagnosis with reviewer and uncertainty; independent verification for ambiguous Stemphylium versus Colletotrichum and visually overlapping blights; quality status; and no unresolved duplicate leakage. For multi-label images, reviewers must record each of the four diseases as present, verified absent or unknown. A verified negative requires a suitable onion-foliage image reviewed for supported symptoms, not merely an empty detection annotation. Preserve the COLD/CEPA source ontologies and quarantine uncertain identities.
+
+The gates before any training command are: (1) source/capture provenance and reuse rights settled; (2) class mapping approved without composite-label guessing; (3) sufficient reviewed per-class positives/negatives across intended field conditions; (4) group-aware split frozen with no duplicate/session leakage; (5) evaluation plan and abstention criteria defined. If a target cannot be met, report the actual class-wise accepted count and collect more instead of increasing counts with augmentation or repeated frames.

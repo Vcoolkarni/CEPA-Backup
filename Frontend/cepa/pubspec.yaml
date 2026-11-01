@@ -1,0 +1,50 @@
+name: cepa
+description: "Cepa onion quality inspection Android app."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  camera: ^0.11.3
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.2.1
+  pdf: ^3.11.3
+  printing: ^5.14.2
+  shared_preferences: ^2.5.3
+  firebase_core: ^4.14.0
+  firebase_database: ^12.5.0
+  geolocator: ^14.0.3
+  http: ^1.5.0
+  http_parser: ^4.1.2
+  flutter_secure_storage: ^11.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/branding/
+    - assets/illustrations/
+    - assets/samples/
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter.ttf
+        - asset: assets/fonts/Inter.ttf
+          weight: 600
+        - asset: assets/fonts/Inter.ttf
+          weight: 700
+    - family: PlayfairDisplay
+      fonts:
+        - asset: assets/fonts/PlayfairDisplay.ttf
+        - asset: assets/fonts/PlayfairDisplay.ttf
+          weight: 700

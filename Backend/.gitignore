@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+*.db
+*.sqlite*
+test_image*.jpg
+test_image*.png
+cepa_backend_snapshot.tar.gz

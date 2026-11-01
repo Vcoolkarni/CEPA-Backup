@@ -1,0 +1,1874 @@
+[
+  {
+    "image_id": "G074ddea77403",
+    "original_path": "original/G074ddea77403.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/BBlight_15_jpeg.rf.f6e3a5ee9a2de51b18fdb72be4c39354.jpg",
+    "sha256": "bf07d50d994141aeba2499fc6c132ea59c2c8d1c2709e8576fd6d7bf4428f230",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G0820ca4db31b",
+    "original_path": "original/G0820ca4db31b.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/Blotch_3_jpeg.rf.a9ff82cf501582a8b652427c8e628cad.jpg",
+    "sha256": "ae169fae8d11092eb6e5b7efacb823f4bd6ece17ff1ef98e936cc84fe40fc8f0",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G08be11ff35b5",
+    "original_path": "original/G08be11ff35b5.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/8_jpg.rf.5cc4f06a369a00966eae65f2318ea856.jpg",
+    "sha256": "f099b14b361ddec4d1accbee1d2e7ae9d664505994c03b114f83f455ca575991",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G0b2253f7366d",
+    "original_path": "original/G0b2253f7366d.jpg",
+    "source_origin": "app",
+    "source_member": "test/images/SBlight_72_jpeg.rf.adba2edc551860b2628ab38909f3e94a.jpg",
+    "sha256": "3bd0d5070c1b64845d67b64730fd36c33c19d381b4bdf120f368b89aa3802c2b",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G0ceb666b8ed5",
+    "original_path": "original/G0ceb666b8ed5.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/s-39-_png2new_png.rf.707dc7b95b93b40ca1437149dfd90ab1.jpg",
+    "sha256": "01c851e1fd3a037d277536effaddfe6aa39484a9f2b9ca075c9cbd0d2f0c15f6",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G0d7805985f64",
+    "original_path": "original/G0d7805985f64.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/s-7-_jpg.rf.87ca7ed47bf9c6bdc3b00164820b0c28.jpg",
+    "sha256": "16807fcf1da198c2c1421741794ce4a2cb8fcc38178afe112f73063ad9fd3757",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G0d871be7e553",
+    "original_path": "original/G0d871be7e553.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/SBlight_3_jpg.rf.2b26016424d1aa1283c8ffd690300c35.jpg",
+    "sha256": "2dbdeee8329228d684094c4d7399e0d9917967e2a36fdbb8bcf0131ce37cd485",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G0fdbb5b3f8a8",
+    "original_path": "original/G0fdbb5b3f8a8.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/1-38-_jpg.rf.8980e03198e35791dbecde7b000741cc.jpg",
+    "sha256": "b45f4878b2c39589d05392d769399a62f7c97fc7c1a288440c1fc5a993c402a8",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G133cdc5948c0",
+    "original_path": "original/G133cdc5948c0.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/s-48-_png0new_png.rf.4c0d7bd4168cb5fa3ae4b08b6bf94095.jpg",
+    "sha256": "f3ab58cb7c38d3491cb1b758df60e2d8b55d7d0d07d8132aa15b07111f34be3e",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G138bdead1e7f",
+    "original_path": "original/G138bdead1e7f.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/73_jpeg.rf.2d05d7456a631fe0521a30f6a971c213.jpg",
+    "sha256": "0a4d741c11b7e1a16d5296af5bac81ed465f3e4c2ba4197da1a20a53a5a57a4b",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G1466ea38f476",
+    "original_path": "original/G1466ea38f476.jpg",
+    "source_origin": "app",
+    "source_member": "test/images/p-87-_png0new_png.rf.d4ef0063b92b9e94902de18245ca73e4.jpg",
+    "sha256": "7268a5539bdc7cf920bd35e2f57cfea6bf0e9f8d49cf5f7bcce5ce3d4a9a874d",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G15e2b359bb46",
+    "original_path": "original/G15e2b359bb46.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/BBlight_39_jpg.rf.057a27546ad75b77513404ab28ef7425.jpg",
+    "sha256": "d0d5b379fb293b4da92f3046d024699e02d32b7574ca70504c7adb7b6f0424b6",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G17ba21105998",
+    "original_path": "original/G17ba21105998.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/1-5-_jpg.rf.0593dd960fd7a566240314ded898d90c.jpg",
+    "sha256": "1b7608425fb397f6f86229567937d5f806f97169bbddee769c863e92f2e4ec1d",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G1826e685705a",
+    "original_path": "original/G1826e685705a.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/SBlight_74_jpeg.rf.a739473b24842f310c193d306b0be119.jpg",
+    "sha256": "b5ef576c1e444be26e34ac0770df330c6fb2104ca4c1f54e6d37f7a74d5693aa",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G1ad959e94e66",
+    "original_path": "original/G1ad959e94e66.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/s-1-_jpg.rf.7ea1b1a0eda3e3c03429cc5263a4b6a7.jpg",
+    "sha256": "73ba8ff30d788e4354f6cd04f0050c2403dd8485e00e7f7ef9175014c47be24a",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G1cf7bbb3e92b",
+    "original_path": "original/G1cf7bbb3e92b.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/SBlight_39_jpg.rf.24962252bb9aa8dde8912daae536c44d.jpg",
+    "sha256": "143eeb5d68cc031635c645dc4cebc2c9c25868c5fd7434060cfc49435bf309c6",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G20a3b70fed23",
+    "original_path": "original/G20a3b70fed23.jpg",
+    "source_origin": "app",
+    "source_member": "test/images/BBlight_66_jpg.rf.f2805a21d37172b887c5143eb031714e.jpg",
+    "sha256": "a05f80dd022367306f74c4cd55f87ff16cc2da1a5414b8bcf2f17b0ccc40022c",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G20fb8805b95b",
+    "original_path": "original/G20fb8805b95b.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/Blotch_10_png.rf.862e15c779cd9868f0ce2855dbd001f3.jpg",
+    "sha256": "0ab0f30ce4f501ea641da0d2edb2d364a0d313f346567836bbb9c4f887cbd397",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G2519109cdae3",
+    "original_path": "original/G2519109cdae3.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/1-28-_png.rf.4e7a71d6c2aa48222b7d017eea2b25cf.jpg",
+    "sha256": "dc785401f49b989c00b535221b448bda5bc0737534351a0077780af8b92d73ec",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G260535e2467e",
+    "original_path": "original/G260535e2467e.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/72_jpeg.rf.a5a0790ff3499d2e3d58a834db5656bb.jpg",
+    "sha256": "266b53b2004dc03e577cd783350e07281289578ca577071f6f6fba403cc3d755",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G261a17840b16",
+    "original_path": "original/G261a17840b16.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/XBlight_75_jpg.rf.961c63d33c04be24a1dbeb583f745f29.jpg",
+    "sha256": "d848be91ec9c3c6a2c5d26520f3f5a35e9c21f86f64b18f4af830dfd4a981657",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G27373d9cf587",
+    "original_path": "original/G27373d9cf587.jpg",
+    "source_origin": "app",
+    "source_member": "test/images/BBlight_63_jpg.rf.5ae3509e8815c0d5a1fb631845e0fb2e.jpg",
+    "sha256": "2e1ef85efa5795e07d51af84401dfa57c4430fc3c67ec5590bea3637d89487a0",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G29b873191b3c",
+    "original_path": "original/G29b873191b3c.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/SBlight_45_jpeg.rf.3dabf42a2feed6fb8f9d8862a29af355.jpg",
+    "sha256": "a49a4170f84c8c43aa3d4b3d93a448f2fa38fbfd5b431f06315695746766236e",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G29babb7c1615",
+    "original_path": "original/G29babb7c1615.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/1-22-_png.rf.121c591b082821ff6dbe836e3315b494.jpg",
+    "sha256": "7cffe20d79ec601ad3536e9cd9e8cd246cbdf58cb19de020ffa12abfc30d8da8",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G2b45be4bd167",
+    "original_path": "original/G2b45be4bd167.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/p-115-_png.rf.0c5a729294f4a87c224e2e0aaa9d0f83.jpg",
+    "sha256": "8c739609b1882d06a1a4d793837cf1bd32e4548f0b8a9eb75ea0a0fd2b6ce2e2",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G2bac19445b50",
+    "original_path": "original/G2bac19445b50.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/BBlight_67_jpg.rf.b0a86464961ac28ce9cc5ace9bfb4679.jpg",
+    "sha256": "2e235b509854e63bf4de9914e1611e3ec8d205983beef8adf24979eedbe37c32",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G2c57661f831b",
+    "original_path": "original/G2c57661f831b.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/SBlight_75_jpeg.rf.7f25d7468cccbcef7fb674a81731e1ad.jpg",
+    "sha256": "9f5ab9189b722b3266d5828667614fb97117b48c3767d2bbde732f713fb7191f",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G312ec3a7b76a",
+    "original_path": "original/G312ec3a7b76a.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/11_png.rf.3bdaf9fc3b7bd463e3f07fbdf0c94a08.jpg",
+    "sha256": "247dae04e040451d5f6adf87a0bbc848fa23388e2585b47c14bacd346aea3e5a",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G32c6003883e8",
+    "original_path": "original/G32c6003883e8.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/s-1-_jpg0new_png.rf.b62b3a9227fd7a6574cb87ee719d8f29.jpg",
+    "sha256": "2b24021e0b349777e79de3444d83dee8436c686474367011361a4b3f7723836a",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G336bbb61cc76",
+    "original_path": "original/G336bbb61cc76.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/52_jpg.rf.3cd8dc473f0f4ad09c96d2fbc91805b5.jpg",
+    "sha256": "66e070b1be9509de6cb77efdd6e5a2d487f183a5b516d1d6e4b2a96dea957648",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G33f5f81f7801",
+    "original_path": "original/G33f5f81f7801.jpg",
+    "source_origin": "app",
+    "source_member": "test/images/BBlight_27_png.rf.f4df6818089d6fe548ccc9d7024e1d89.jpg",
+    "sha256": "2ff8cfb1fc085262f82fbe8d4db5d625db1ef90ab83bf2b983ad309d9636284e",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G3640342d54e1",
+    "original_path": "original/G3640342d54e1.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/Blotch_23_jpg.rf.7c786fd85fdd251d458d8ad98c61eb76.jpg",
+    "sha256": "0a3dfca6da14479ca4d6086c0629ed95ee61bdf5237234a5cab9f3875352e131",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G377a72a6e9d1",
+    "original_path": "original/G377a72a6e9d1.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/s-1-_jpg2new_png.rf.a526be89c48ff837e61b4e78444e89b6.jpg",
+    "sha256": "b56a3f60d5690bb6a31cbe388d240441d868a15f14c459013d3d4d13126b2721",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G3996270135f2",
+    "original_path": "original/G3996270135f2.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/27_jpeg.rf.2abb6d0621078b0830f2e1fbacb26186.jpg",
+    "sha256": "5f5bc3617278a077678910f255d88c650d26b76f1de49f7932994c66744ccb7a",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G3a6fcafb701f",
+    "original_path": "original/G3a6fcafb701f.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/47_jpg.rf.4a0cda4d7466119adb4bc61db262ca4a.jpg",
+    "sha256": "5c8115f2461421670f88f615b8aa30b153c7beb845b5082288c708e36f20ba83",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G3a8cbd8f6139",
+    "original_path": "original/G3a8cbd8f6139.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/66_jpeg.rf.8ac127ba5f1c357c1612f3069d3756ee.jpg",
+    "sha256": "0d694b3fada7b60d08180de42937e43377925f791a2348b015a1cf468a658fb1",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G3c2601d25b36",
+    "original_path": "original/G3c2601d25b36.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/67_jpeg.rf.2824921e6324c40d8708cfc278cd7073.jpg",
+    "sha256": "13f8ec0db2a7ef3c8915fc30ad429b6314a0e80201fb71e5a744d364f8c2d6f1",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G3c7335d12bc3",
+    "original_path": "original/G3c7335d12bc3.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/BBlight_36_jpg.rf.6342f067995e02b806b3249ab1574f04.jpg",
+    "sha256": "4a6021391ab9d795b1ad8abc4ac10ecc537ee3cea1b7a72405c3a3428acd7fcb",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G3f3483e7f967",
+    "original_path": "original/G3f3483e7f967.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/1-40-_png.rf.de8b2b702bfeaf296355cae027c154d0.jpg",
+    "sha256": "2e6d9d240a94f4e915a855e8b2b3f45f5dde00ca7d0d14c8e3ce3a776acd8bde",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G40af20c5c19a",
+    "original_path": "original/G40af20c5c19a.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/22_jpeg.rf.24aecd68450b5bbcf3668e5d3721f079.jpg",
+    "sha256": "d2d895bea7ca21dc3eed4bb6355d1ccecfc658fb044b05a73fe64451982b94b4",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G42e8541d76fc",
+    "original_path": "original/G42e8541d76fc.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/Blotch_65_jpg.rf.a26541ea4ec4cb9e7c5e7c2e23d9c341.jpg",
+    "sha256": "e255989361f415d1155251dfc5e4c84d6afb2cf3f41cc625f4e3a9a440acaf5a",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G4a057181def9",
+    "original_path": "original/G4a057181def9.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/BBlight_4_jpg.rf.27ef5677a2b52e1041f98ac57c359db5.jpg",
+    "sha256": "0625f9fbafcf741d4d98b60c8f48447ae88eb025c7237599d9ba47cdf95aef47",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G4aa9588d3f80",
+    "original_path": "original/G4aa9588d3f80.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/Blotch_20_jpg.rf.75f20850ddd37ad25ffcb8d21f1d6b88.jpg",
+    "sha256": "5626e1024c4f2f33ff4ae0ee7fa48d43decaf116f1b462eb8b6ba92b85188344",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G4b9cbfca5630",
+    "original_path": "original/G4b9cbfca5630.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/Blotch_14_jpg.rf.89b307e9eb40b7c76c9d1bb56a18302b.jpg",
+    "sha256": "100e6cabb36ad56cc70bbf0258d4ba79b066e25983aa53a5820a51f354fbffa1",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G522f953431c8",
+    "original_path": "original/G522f953431c8.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/Blotch_27_jpg.rf.8d51c69ffaa128f8ec11017ef37624c6.jpg",
+    "sha256": "48bfef19516c267934ca15da886b4e2861cab2fed2be4a1ac77e0759e3a5ce01",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G53303fb89425",
+    "original_path": "original/G53303fb89425.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/Blotch_66_jpg.rf.4bf978062562f33fd6a704476b05ae52.jpg",
+    "sha256": "061e09ea0cd4e3163493e44109eefd8063bb7dc2d052a5acfcb9324a01490d9f",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G5396ede3d737",
+    "original_path": "original/G5396ede3d737.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/65_jpeg.rf.e0a052f8d26c40c92ede0ccba77035fd.jpg",
+    "sha256": "f2b4f86537c484867fe427e52674ae511ec5296e72556e3d731607763b7b0d0a",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G53fe4077f0c5",
+    "original_path": "original/G53fe4077f0c5.jpg",
+    "source_origin": "app",
+    "source_member": "test/images/SBlight_55_jpeg.rf.80a63123d73a10e355d7b83eaac9c891.jpg",
+    "sha256": "01cafd12f1d4aaa99abfba3334624dec5aad4a381ec65dcba061d67a3f86cf76",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G5619ad86dec6",
+    "original_path": "original/G5619ad86dec6.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/BBlight_21_jpg.rf.7d9e40b7b732a12053eb91d5424451dd.jpg",
+    "sha256": "21ea1b9baba5819f808336ac1ab2d883c22da172359aeb6bae60fa91c60f389b",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G5b3a96fc9805",
+    "original_path": "original/G5b3a96fc9805.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/Blotch_21_jpg.rf.b61664eaf54f8e71a1fe3e7e456b68b4.jpg",
+    "sha256": "c41358d6bc485fcdcf4b9171be5eb7c9962b15cfd200f0c9bda4e5fdb53990fb",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G5d2639bd632a",
+    "original_path": "original/G5d2639bd632a.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/3-79-_jpg.rf.da585eeb57fa093766b847c32823e935.jpg",
+    "sha256": "17856f0336b9737146ffc53709b443e7fa93111d0fddd37e2a4345de28a7ac1e",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G5f58461a8b7e",
+    "original_path": "original/G5f58461a8b7e.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/SBlight_64_jpeg.rf.69aedf0d29e90be156ed274d804651ac.jpg",
+    "sha256": "e074a85e8e6c26968dbd3de94e87ece5d7ea50863545f76e17ac1545df093424",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G60ba787239aa",
+    "original_path": "original/G60ba787239aa.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/Blotch_73_jpg.rf.c57420bceb3f05c4c8f4770f0b032fbb.jpg",
+    "sha256": "906c8b01fda73538b4403f32feead1d262c21fd815306ddbd8fb73f3006569cc",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G62d843734a16",
+    "original_path": "original/G62d843734a16.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/64_jpeg.rf.75a51c6f49149a401fa83d6b0be7f4cb.jpg",
+    "sha256": "50a6d622975f9b040b2b41481c79c94816c1bbb46388c6cc2ec2859790e2103f",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G6bab0e70c581",
+    "original_path": "original/G6bab0e70c581.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/Blotch_8_jpeg.rf.0820d665c522ce6c0154c65d21974084.jpg",
+    "sha256": "7b85e9ed08379e679b4344c0ec16f8debca45a11552bffaeefddd60b8668dabf",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G6cf7dd552d4b",
+    "original_path": "original/G6cf7dd552d4b.jpg",
+    "source_origin": "app",
+    "source_member": "test/images/50_jpeg.rf.777ccf4dc8ec9046ade7df18edffaeec.jpg",
+    "sha256": "5466f47fc5487ebec77c1ceb556346b7266c8bb268ed213973a7a66ea5a602c1",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G6e2aed3b9db7",
+    "original_path": "original/G6e2aed3b9db7.jpg",
+    "source_origin": "app",
+    "source_member": "test/images/48_jpg.rf.49dbf0f956ed19c746b71ceb8d475d42.jpg",
+    "sha256": "3a4cdf9429cb2db2450cc7aa3bc67d942442107d06a69981081fca798de018e1",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G6fbfd8448e1d",
+    "original_path": "original/G6fbfd8448e1d.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/p-88-_png0new_png.rf.d99ddaf99c6cc0992d356632734771c8.jpg",
+    "sha256": "396f0f5deca1114c481b28fcd5042fbfb309b81b9f7b45dd5bff8395a0b63029",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G70a90f208969",
+    "original_path": "original/G70a90f208969.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/BBlight_20_png.rf.d102d1b7a48b20ec7b6c9b50241ba1fd.jpg",
+    "sha256": "36db8fdfa14e511014568e3144750ee70de14e06ece436d9a20e7bf881573973",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G73bba7a99790",
+    "original_path": "original/G73bba7a99790.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/BBlight_73_jpg.rf.eaaa8bbba082ba939c473939d35a606b.jpg",
+    "sha256": "966c97349b2a06dc0b58b2a147c5e2b5502cb4d833db6caa7784d77855c93a1d",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G7443c74740a3",
+    "original_path": "original/G7443c74740a3.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/SBlight_71_jpeg.rf.a1f168c7f7b8a5376c4c7a8d51459733.jpg",
+    "sha256": "f1d2a7269d3c6efa30dc76d6d28100ddfe0cc635f117d3d0a2428fd7c37242ec",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G7528c41778a2",
+    "original_path": "original/G7528c41778a2.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/p-97-_png0new_png.rf.3d98bfedf35c9e29f447449d841e2331.jpg",
+    "sha256": "5a5388d2ba6144eed1836a837e6811a063e1771d40ba75e8536cdc700e5361e6",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G7621212d4716",
+    "original_path": "original/G7621212d4716.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/58_png.rf.c1fd76a660db0003ff31b3ece93ddde0.jpg",
+    "sha256": "61ca7217bf5b93aad75855832a118781d87deae4216004b26e5ec03798d16693",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G791ce64d0cfe",
+    "original_path": "original/G791ce64d0cfe.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/Blotch_69_jpg.rf.c153478d47fd355c1e409c741b862e1b.jpg",
+    "sha256": "11543babca856c169af9238a58d08e783b71e531e5496d21e704f9556a0db359",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G799ab586edc8",
+    "original_path": "original/G799ab586edc8.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/21_jpg.rf.0de627512729558ecdfea28010200af0.jpg",
+    "sha256": "52bb93ab33e72c590d244307a2722909bcce8ddd4ea489d6363e9d0a22fa6636",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G7aa2dd8ddb34",
+    "original_path": "original/G7aa2dd8ddb34.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/s-8-_jpg.rf.26e418122b41e219f0c3375feada05e0.jpg",
+    "sha256": "2967487ec8846ec3d08e00374801291479adab7097ad33225d73076a441cc292",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G7ded7c2f58f7",
+    "original_path": "original/G7ded7c2f58f7.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/SBlight_62_jpeg.rf.48b78e3644b2add44a5262cd41d983fd.jpg",
+    "sha256": "b3a8736bdffd55e5a1af67924aed6c154724a514043110b38c1455397e892eef",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G7ee6b0765896",
+    "original_path": "original/G7ee6b0765896.jpg",
+    "source_origin": "app",
+    "source_member": "test/images/35_jpeg.rf.000d88748d8a12ee640d7749d4fdcd4c.jpg",
+    "sha256": "6ce4189753e1ce6437731ec76dda3fe926d626931bfafbed432810efee4d8f6f",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G81fc641b32ef",
+    "original_path": "original/G81fc641b32ef.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/s-54-_png0new_png.rf.f21b55ab9166f4e2328a32e14d93254e.jpg",
+    "sha256": "37057f9c1b0e6419afef179aca19019497a99ea3796248c61117b4301f301405",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G831274849223",
+    "original_path": "original/G831274849223.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/SBlight_43_jpeg.rf.d94938fb1bf83d8ba327943ba7b9d7b0.jpg",
+    "sha256": "b84fbf40a2ed819621046ff9a5bb507580a7f2b9d49aaefe4af6ba0800de1fd9",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G83a0d5df8946",
+    "original_path": "original/G83a0d5df8946.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/s-54-_png1new_png.rf.4253655c2b0367d4e60f1859b869f72b.jpg",
+    "sha256": "fa60a65fdeba9519ebc9873675185092eb85a754aa3cb234649f99229938cd71",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G844c73ee5398",
+    "original_path": "original/G844c73ee5398.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/SBlight_38_jpg.rf.c196fae5775e8a8f8ab81bb3db79542e.jpg",
+    "sha256": "f8875a189f5bcc446b8c7875c5b132e766f2a5e4e7571967a358998ae3cf3937",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G8545caa1dc44",
+    "original_path": "original/G8545caa1dc44.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/SBlight_51_jpeg.rf.9e4c5eabd32d02dcc34803da237fd2d8.jpg",
+    "sha256": "79784b3adddf6fb7113f2efcf8a8a6f34eb3e0b18d4a20faaac5084c0cdb3ad7",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G855708c7c0a7",
+    "original_path": "original/G855708c7c0a7.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/BBlight_38_jpg.rf.d6de64de273c242f5b8fd9b0ebe9fc72.jpg",
+    "sha256": "29539019f8cd69df6c33ae5339ab84869dffd46a085f3d2df4c22be0c75b25fb",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G8889ea657ed8",
+    "original_path": "original/G8889ea657ed8.jpg",
+    "source_origin": "app",
+    "source_member": "test/images/BBlight_23_jpg.rf.e49b2584c373988032c5829079eaa955.jpg",
+    "sha256": "9a0d6dab369b203f246b7dff53cbbb92f53b4fcf60a7204cfb39f907b2165c9e",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G8aff3247b7ca",
+    "original_path": "original/G8aff3247b7ca.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/32_jpeg.rf.eb88f6e08c4c03a29ce37fa188a8d137.jpg",
+    "sha256": "c1e8904363a8c7627151ac6d5d4cb2d3ca851ecdc93858fc4987e4a28ed42f2b",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G8ea06d84d01c",
+    "original_path": "original/G8ea06d84d01c.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/s-4-_jpg0new_png.rf.81a42895124b1790b32f44889ef890e7.jpg",
+    "sha256": "ed67b21604d7b5586d3a45a65a9afe6827e237069b998314936a57637860f0f9",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G9076c4b568bc",
+    "original_path": "original/G9076c4b568bc.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/p-12-_jpg.rf.e52ec2ebb2e28350e07cf3717267502d.jpg",
+    "sha256": "672cf73fe88b8cdd18f2b02a6a90fd900b8cdca718472c50bb3841a3bd57aed4",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G92e1139111b8",
+    "original_path": "original/G92e1139111b8.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/2-33-_png.rf.379421fb3a9a50455bead315accabc56.jpg",
+    "sha256": "f52fa880e7766ed1d2661af14bd00e9f8b53063f7cb12438c05f46a413143cb8",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G940ce95414bf",
+    "original_path": "original/G940ce95414bf.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/3-2-_jpeg.rf.f978fed359a9aec10242818ad68f3565.jpg",
+    "sha256": "43c6d6f3e337f7433c7a538ef1b47bde316a42b81ff6d476737e7c94a09d3cd6",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G95edfc765a41",
+    "original_path": "original/G95edfc765a41.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/BBlight_37_jpg.rf.27fd49d2165507f08c66909523e2fc38.jpg",
+    "sha256": "6c2e0c28dad37e76de44713b870fffe2ba2f43a50fd47aa2b77f34c5612ba75c",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G95eebe5600ef",
+    "original_path": "original/G95eebe5600ef.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/1-52-_jpg.rf.0603f030ed1f32be60dff964ae4b8c0e.jpg",
+    "sha256": "bbae2926d740747358cb069a2ec6d6640f2ef9701dfd9eedb21225db48db6b18",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G96d052d42ff8",
+    "original_path": "original/G96d052d42ff8.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/p-21-_png0new_png.rf.9bbcea4d80d8eea3f9ddc5b6ad413504.jpg",
+    "sha256": "678863af3e797635aa7b0fb9dbe3a87d9ff2e7cbdd6186abdc95717eb0426c57",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G99df1d44ab50",
+    "original_path": "original/G99df1d44ab50.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/s-34-_png.rf.df84ec5cd4679e6ae0ecb60693dca261.jpg",
+    "sha256": "3a02bd655fde786f2d5a972f810faebb3d02540ce5be1e86b4046c978ae13cb2",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G9a049e99ea26",
+    "original_path": "original/G9a049e99ea26.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/BBlight_59_jpg.rf.cc0b024e4b518e6aca4d03c3d2d2248d.jpg",
+    "sha256": "593b1ed88c44afe65d20f5a97c25861789301229f94d5c2a78ee80febd98d8cb",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G9bbdb2f12cb5",
+    "original_path": "original/G9bbdb2f12cb5.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/3-39-_jpg.rf.51fe4566d74c4c50623e86dde5244da1.jpg",
+    "sha256": "769ec69154772cc2cfa31a2ae194034bc2ef34fe191ed07902d3e32a9648a960",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G9c0bc37325ec",
+    "original_path": "original/G9c0bc37325ec.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/Blotch_52_jpg.rf.9d667299cc99a5013f148df7f3cb2e0a.jpg",
+    "sha256": "e1718e02de5de811a85b8afefc2e21d87fbfa0f8cde443b7eb1627132294029f",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G9c3f69b0f78c",
+    "original_path": "original/G9c3f69b0f78c.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/p-56-_png.rf.6f12453691769db44161815028a412f0.jpg",
+    "sha256": "3cd991d2fc8507e0051fa6c4228acd2e0b43a13c02514196fddf25d78bb59f97",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G9cbea2b10178",
+    "original_path": "original/G9cbea2b10178.jpg",
+    "source_origin": "app",
+    "source_member": "test/images/BBlight_74_jpg.rf.73ed44e8397acb5cd02edb06dfd05a90.jpg",
+    "sha256": "d33165561d709bc947fb38f07172253a5dabea35e1f8cb7ab37101d60e7ec641",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G9ee5fa5805d2",
+    "original_path": "original/G9ee5fa5805d2.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/XBlight_8_jpeg.rf.8d1a35a0cf27ba051edc7a5dbd92e73b.jpg",
+    "sha256": "159e2986d753794770fd678b2cf81f3a9fe7238293fec42651b3f9fcda8ae559",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G9f4875c6e6ed",
+    "original_path": "original/G9f4875c6e6ed.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/XBlight_5_jpg.rf.c88c1a1caff3dd139565130959768ae2.jpg",
+    "sha256": "dc20be3dc15033712ad19a8dec5f37cd4a2242c44b4500056dc286fcfa1591fa",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "G9f79db5132fb",
+    "original_path": "original/G9f79db5132fb.jpg",
+    "source_origin": "app",
+    "source_member": "test/images/SBlight_40_jpg.rf.e3550cfb530314986aca171d270ad20e.jpg",
+    "sha256": "df97bdb023f16f5bcadabd62e65a6ca209e1cd31489679d19890825f267cd4be",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Ga0868de2585b",
+    "original_path": "original/Ga0868de2585b.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/3-35-_png.rf.d81a85799898c12a69d92de640d21efb.jpg",
+    "sha256": "3d39c7a8667c438ead216cf8e1a0310446a575168bec8b8e933255851d3a470f",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Ga3a4baa185a7",
+    "original_path": "original/Ga3a4baa185a7.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/44_jpg.rf.aaef7618d657506336035a51e5c790d3.jpg",
+    "sha256": "7ac4485174d199fc5a82327c251033c632468f2b71b853453044854c117d2fd8",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Ga3af093d8233",
+    "original_path": "original/Ga3af093d8233.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/28_jpeg.rf.5de06460fb36460b59b2698e03fd9a84.jpg",
+    "sha256": "16afd30a0bbae3f56d6fa6a022d2835980b2a66ddd35d334afa77046d5a3bb38",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Ga635fe2809dd",
+    "original_path": "original/Ga635fe2809dd.jpg",
+    "source_origin": "app",
+    "source_member": "test/images/3-5-_jpg.rf.4fd3c446d2c517b16e9c7281ef310968.jpg",
+    "sha256": "4a9c29f2d4d26f297d477aee1d0f712b15f1226ae8b8329e23c63bbca8636140",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Ga6796b8cb47a",
+    "original_path": "original/Ga6796b8cb47a.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/s-62-_png0new_png.rf.f38bf336b91238fb2e8bc9439a4435e0.jpg",
+    "sha256": "8d6924daea3d82b4e400086b7b408212c4e5dff227ffe3fe4848c6284f7d4e13",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Ga6cf3255c296",
+    "original_path": "original/Ga6cf3255c296.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/Blotch_67_jpeg.rf.bd645381411e9cf2726206d81164972d.jpg",
+    "sha256": "96eb8f62034d0dfc6e0efc5b04becae8af8779bd35e233cd4e5bec6a189a4347",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Ga6e4c6d25549",
+    "original_path": "original/Ga6e4c6d25549.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/3-40-_jpg.rf.ad8236edb55aa05bdcc880ace7627daf.jpg",
+    "sha256": "4accec30a21b2cdfc3fb269e41724fdc046b9a73b575a0d69e3d4631d20a6453",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Ga7368a42d158",
+    "original_path": "original/Ga7368a42d158.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/SBlight_6_jpeg.rf.9fcd961d159d41985cd919ae2eb1be49.jpg",
+    "sha256": "7b69379a154b8a933bc4317eb7b1532366dcf079d1902dee1908d727c007dc07",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Ga7403ee49530",
+    "original_path": "original/Ga7403ee49530.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/BBlight_70_jpg.rf.35b7333a2cb8e59265039551a75bc3ef.jpg",
+    "sha256": "715d17bc168eba88e751040a80261efe9e4dc44a96b7868a1077a196602c1e89",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gaa8a2d1b4ec3",
+    "original_path": "original/Gaa8a2d1b4ec3.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/SBlight_37_jpg.rf.69ead7828def7a5d3fe06b7c6b0eee13.jpg",
+    "sha256": "eaa6a953da79989111bff44274a9ade8ca2febea0a75f39309f2bacf1d42e47f",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gab01eedbcd60",
+    "original_path": "original/Gab01eedbcd60.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/BBlight_28_jpg.rf.43ec3061e288835a130bd8c926cfab6c.jpg",
+    "sha256": "dc87f42bd5a5bd6581884b908ca5fc98c369a1547ad6ad194c7244958739baf8",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gacc70bceb1ac",
+    "original_path": "original/Gacc70bceb1ac.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/20_jpg.rf.14bec8419b06063ff1875cff259223ec.jpg",
+    "sha256": "ab7be83514433dc0ceabed52041bbb7034002cd9ea8851d48f4cb363183a0997",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gad9b9e425c91",
+    "original_path": "original/Gad9b9e425c91.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/60_jpeg.rf.5f34d315ab8dd8491e745630d8fcc783.jpg",
+    "sha256": "55d3da9c97c447e4794fe7354efdb89fab2748d72b6826b111884c471c7a3d5d",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gb0831aa32967",
+    "original_path": "original/Gb0831aa32967.jpg",
+    "source_origin": "app",
+    "source_member": "test/images/s-1-_jpg1new_png.rf.e6ef058b3e936be995097c8f68e92edf.jpg",
+    "sha256": "172f41f5414365d532d08045ce52ca4347f8a188db5cc17ac54907d8c0f0a880",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gb1c5a75232c8",
+    "original_path": "original/Gb1c5a75232c8.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/29_jpeg.rf.3f8f28bed318a697f0109d11d749168c.jpg",
+    "sha256": "d5b5e4d8adf9e6dc9a74b8c44b93da9f93660a612ba829a96c6cd5d831dcb7dc",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gb25a2aa573b2",
+    "original_path": "original/Gb25a2aa573b2.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/SBlight_73_jpeg.rf.fcbc9397b64aab8313e30b6389daf3e2.jpg",
+    "sha256": "2eb208e4972439e4837d1c25d5959063fea1f619efb3b89ff8995b6009640389",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gb76b69961aad",
+    "original_path": "original/Gb76b69961aad.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/BBlight_55_jpg.rf.224ab7fbfa2a7ef4c5f8210824e7769f.jpg",
+    "sha256": "059623ea3d51f04082cc9334d2ec93647223a733034df06d6696bdf56b485b55",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gb7de129ffba6",
+    "original_path": "original/Gb7de129ffba6.jpg",
+    "source_origin": "app",
+    "source_member": "test/images/s-53-_png2new_png.rf.3c4acc0331d3526d3567ced4b456f80a.jpg",
+    "sha256": "dc7ed780ab8fd5c484d91d04d38a18117b262c527658287949ac62933ca6e7fb",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gb82f8d7c769b",
+    "original_path": "original/Gb82f8d7c769b.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/SBlight_10_jpeg.rf.4bf8f6170ed329091f95f42d9f2f8f59.jpg",
+    "sha256": "f49fb64fcbeb95dfdf53aa32f4ea6eea6043abfe1f1babbac414c711faf473b1",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gb8c494ee8339",
+    "original_path": "original/Gb8c494ee8339.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/SBlight_59_jpeg.rf.93396fbc40066222e92e41714c47ed32.jpg",
+    "sha256": "c70dd4bbb76829af1e384b8c2ecb13f20651da8a64c27898e7722fa1193fb2fa",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gb911baeaa1ac",
+    "original_path": "original/Gb911baeaa1ac.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/1-56-_jpg.rf.964757c673059ab413ae7b540f61ae18.jpg",
+    "sha256": "3826f59071401f42c6ec95d17895d5e46701932a2ac29ab27a2a7e77ce83e628",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gb969cbcd7ca3",
+    "original_path": "original/Gb969cbcd7ca3.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/1-51-_jpg.rf.21e4aae169af91fe583224e4b23b2ab2.jpg",
+    "sha256": "35e77a5e9f45af51e365cc9a459533f3fc807ea24f9dcd0d40371e0f948e1c3c",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gba7e4e7947a9",
+    "original_path": "original/Gba7e4e7947a9.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/45_jpg.rf.8bffdab35f8055180f4ca81c3c7e7122.jpg",
+    "sha256": "889e79209c8697f0fd25e4803f8b1186222215b9a67bbd749621b61ad68bfb38",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gbf0d8917479e",
+    "original_path": "original/Gbf0d8917479e.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/s-8-_jpg2new_png.rf.b6ffdd36933777fc64b38f2a6b0ac8de.jpg",
+    "sha256": "59037e8255a94407de477b2ed67b4b4c8ceeadbaa4b4f450f714a64603c5a183",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gbf909b224955",
+    "original_path": "original/Gbf909b224955.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/BBlight_72_jpg.rf.e379da02bdde16c8a0766b010d1e21b3.jpg",
+    "sha256": "9793c35877ef586d6d124770f47c8eec7d99f004f7a73bb41059b408abdfd8b7",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gc1a584626eb5",
+    "original_path": "original/Gc1a584626eb5.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/p-23-_png0new_png.rf.dc0c68cec6194b94ea09cc164a86d700.jpg",
+    "sha256": "2a199d225f095628b9488401d6d1c2bbe4ff61aa002ec5f7b50eca18c2fdbfb9",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gc54f18b2b468",
+    "original_path": "original/Gc54f18b2b468.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/13_jpg.rf.587bf1cd7a0caf4d25ea05dc3e36499c.jpg",
+    "sha256": "d14f05c617c5761ac9cb0ca857e48a3b4d1dad66f25ca6df1ee5a327638bb5bb",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gc960a6e7f0d9",
+    "original_path": "original/Gc960a6e7f0d9.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/74_jpeg.rf.1e0713d191b45841b7627a6af1bce49d.jpg",
+    "sha256": "28454e0238bec21e8a44283f273e5b876f6dd42b4def9e64467db9b90012ede3",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gca6e6acbaf4a",
+    "original_path": "original/Gca6e6acbaf4a.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/1-13-_png.rf.801d25b29b74b9a4bca85370882c5b62.jpg",
+    "sha256": "9b4809501c261af1c3e52c4779badf8dfe11704dec162738a4edba8ac6fb29fa",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gcba0d3aedadc",
+    "original_path": "original/Gcba0d3aedadc.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/SBlight_70_jpeg.rf.5c06d9d09149d0eea1c8230b20691686.jpg",
+    "sha256": "e74289aad0aea1edeb1fb29fae405bde6390cae448b4d532ba820d7e27a115a0",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gcc678adb1a2e",
+    "original_path": "original/Gcc678adb1a2e.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/BBlight_68_jpg.rf.a2602a200b9924ed3b9c2b5463ea238a.jpg",
+    "sha256": "166ef58e5f7081787019a26e440f9516201fe8f27b229059c8a206ae4247c271",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gcee04af41aa3",
+    "original_path": "original/Gcee04af41aa3.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/59_png.rf.3f08d5807ebfa0e484c782bb7525f980.jpg",
+    "sha256": "b55c6da66f7bdab0f7ceb9975b09f83ee5f42122fc34df8b1a2c1ec0223ee846",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gd0e80acfdddf",
+    "original_path": "original/Gd0e80acfdddf.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/Blotch_35_jpg.rf.25c6519c54dcf59d6894ea2e697076ee.jpg",
+    "sha256": "585622fbd966e4e368e90f4881e58b2fe931a451ad09ab10a8129899eabc9878",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gd1d218741c0a",
+    "original_path": "original/Gd1d218741c0a.jpg",
+    "source_origin": "app",
+    "source_member": "test/images/BBlight_71_jpg.rf.e779adf9e236190c82a609749a5b24eb.jpg",
+    "sha256": "52aae19db9d27d6ca7e3a8600d4f9e509645c385f0505545c4c81dc2bca9e034",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gd25a6487e7a5",
+    "original_path": "original/Gd25a6487e7a5.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/BBlight_64_jpg.rf.87b3ba4601d85529906f16866a5376c8.jpg",
+    "sha256": "5d184c7a33032bddc28b051c3df799cc81214e4148400d66ae78b6bc3f2c69c0",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gd541a41622a1",
+    "original_path": "original/Gd541a41622a1.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/XBlight_39_jpg.rf.e5a9454d1aabb4058876b2a5e080796c.jpg",
+    "sha256": "b2d30b86e7dc650c7707f9f3ef0e04fd4c5b114436754ba6beef58a28515b0be",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gd5429fe46d97",
+    "original_path": "original/Gd5429fe46d97.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/3-6-_png.rf.f43f58c0c3c65136b8dd8d8c7d2a3ac6.jpg",
+    "sha256": "873fef3aa3cf01a9989dddd5977c0d51c6f3d66b55882c58091f8a32f9e47e36",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gd59bb7f7b660",
+    "original_path": "original/Gd59bb7f7b660.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/p-62-_png0new_png.rf.b0e9ee0bfe413a9fd0299664f7e48998.jpg",
+    "sha256": "6f68d209e1e884527f701d148c97a4da6fa6e13feca3c7a2c1a59ed2336226ae",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gd7fd246ca6de",
+    "original_path": "original/Gd7fd246ca6de.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/Blotch_15_jpg.rf.8e6d87f745e6f43619615357ee00af29.jpg",
+    "sha256": "2caf1b7e08de82df87f9644722ed668074dc3a1806c962b08f1621148f3c9d62",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gd8e7b678680f",
+    "original_path": "original/Gd8e7b678680f.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/XBlight_15_jpeg.rf.17ab548885fdc02270145805796c9cd4.jpg",
+    "sha256": "213953464cc0a92180dad3f4c30c8407d0ce181ec36e70b22fed9c2368f90e93",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gd8f95f326bbb",
+    "original_path": "original/Gd8f95f326bbb.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/3-66-_png.rf.520cbbc2f50836c485c2c0954acc3867.jpg",
+    "sha256": "d3a73dd80167e60691d0e64bc067b59816e103daf39c1f0343fda86d28804d6a",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gdc564e8dcdf3",
+    "original_path": "original/Gdc564e8dcdf3.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/3-6-_jpg.rf.d5dc4d74ad47b3795a82ae2738c5d1f3.jpg",
+    "sha256": "b5fa4b12dc23ca1806011ff3fb6ba1a19b69f4285097cc4c791d70b3cf15443a",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gde808292d67b",
+    "original_path": "original/Gde808292d67b.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/3-43-_png.rf.6331466e2d5a466a565c5b21ef90ec13.jpg",
+    "sha256": "43ac79194245e93bb1d79ffc5ffbc53400c99d43b01a3a558bc5eaae5eb0ec07",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gdecdd530604d",
+    "original_path": "original/Gdecdd530604d.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/SBlight_8_jpeg.rf.989794cd550daa2047deab9394efe2cf.jpg",
+    "sha256": "05abbd8a559a928e2a3418268b9963ec15b423c0496f88017b5a3c16586d4a39",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gdf9f55670b27",
+    "original_path": "original/Gdf9f55670b27.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/BBlight_34_jpg.rf.9afcae5af0e43035d5ef6bc362ae7054.jpg",
+    "sha256": "bd74c115f4c8bfb442fbe96770e0b78e65b44cd972ac769e7609b1ce91d71bee",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Ge081515c86cc",
+    "original_path": "original/Ge081515c86cc.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/SBlight_29_jpg.rf.20883e15f90782a7511dc06c84ee4465.jpg",
+    "sha256": "315127289b2348e9718e32717693f852ff5c3df836bd3998a7bee1047df013fa",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Ge0f956943f81",
+    "original_path": "original/Ge0f956943f81.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/26_jpeg.rf.1921f3fe76edb0b56ecb8e20502bdfbb.jpg",
+    "sha256": "b3a882d804b718966a375a0298c411329789a3bfba13647696b0d24406d86426",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Ge3145aa250f4",
+    "original_path": "original/Ge3145aa250f4.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/p-10-_jpg0new_png.rf.4fe1b0c6d24dce01d4038585a300deef.jpg",
+    "sha256": "55ae70a28345969927b0fa9674c9c5341e3309252a1771eec74f314b7c09fdec",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Ge61325c961a3",
+    "original_path": "original/Ge61325c961a3.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/63_jpeg.rf.42d60e335fd7579b8eca272168f429fa.jpg",
+    "sha256": "12aecb5b366f511376c7f02a4d788d4c8514c4ea4f68e12f010164a59f4b21fe",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Ge6972f82421b",
+    "original_path": "original/Ge6972f82421b.jpg",
+    "source_origin": "app",
+    "source_member": "test/images/SBlight_2_jpg.rf.0f6ca5dba177086348c3d5ed91961fda.jpg",
+    "sha256": "07a1e8eeb5bcddc136c0cde2f643835653bd3ddb918110400362b8ef412685ce",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Ge8b9087f3412",
+    "original_path": "original/Ge8b9087f3412.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/30_jpeg.rf.4121b7366513a189c6a1d4d14b77d814.jpg",
+    "sha256": "e43dbdfd3249b05ab027ad64b0d136432d3f2ce90846520c9904a51b4026e53a",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Ge9e68c9a5df4",
+    "original_path": "original/Ge9e68c9a5df4.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/BBlight_14_jpeg.rf.90f3cce143b5320ea77d322477c21018.jpg",
+    "sha256": "9c4d0e968c3636b91408ebf006f6e7c2fba0c1334eb019ef7a6cc16810ada844",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Geab54d489b4d",
+    "original_path": "original/Geab54d489b4d.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/SBlight_42_jpeg.rf.2d57a422e4d1859a0c3e005b83b65b5b.jpg",
+    "sha256": "dc838ae5497f2c1431adc7b0337de3241907385f90ff872adb2c3e1e7bea1b83",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gece420841401",
+    "original_path": "original/Gece420841401.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/s-2-_jpg2new_png.rf.6d3532e188ae0d4fcdb078870734d992.jpg",
+    "sha256": "991aba250a909f683c3f46c2c10eaa7fa57ceea738cc1f96bbb8da07eb50263e",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Ged01b4cd5b1a",
+    "original_path": "original/Ged01b4cd5b1a.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/24_jpeg.rf.f408854dd27e5b3692e02930708717cb.jpg",
+    "sha256": "0fbd40339d743ac1996eaa9ef69985cd9de5f5a9cc99b4a805714a621faa1444",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Geeded35b24e2",
+    "original_path": "original/Geeded35b24e2.jpg",
+    "source_origin": "app",
+    "source_member": "valid/images/SBlight_4_jpeg.rf.49f226cdd424c323e50be7af309c7c90.jpg",
+    "sha256": "e8137ec8e199687df939c9a2ebaba5c3857514802355a10883fa0c6ae3baa90c",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Geee366ba3227",
+    "original_path": "original/Geee366ba3227.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/61_jpeg.rf.c8e65cef9cb35dda68ce6c7c0f28cb0e.jpg",
+    "sha256": "a3e1cc154cb9377816fbf9f5e96ac12aa2136895b4942fa858aa7240c2da25ed",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gf0497da33a81",
+    "original_path": "original/Gf0497da33a81.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/s-24-_png.rf.38c77000b52baff270019f86fa3d6490.jpg",
+    "sha256": "786c1de2ccffc717c352754b3ec8a7ef6d3d5acf57565ecf220b88f7f2bc626a",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gf1e96b8d5a93",
+    "original_path": "original/Gf1e96b8d5a93.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/4_jpg.rf.3d13e5369d19695d518765b111abdbc7.jpg",
+    "sha256": "5e00f0089aed0de19fc057dbf4517e41e9aa2d4e011345edae3d03fda96c224c",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gf48231a2fa0b",
+    "original_path": "original/Gf48231a2fa0b.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/1-17-_png.rf.8512fc26b5b25610ae3ed434b809d9c0.jpg",
+    "sha256": "1027233ddb54294eaf3edc5c2d91beb47d41786da9799d857f41f26a1f35024d",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gf4acdda757e2",
+    "original_path": "original/Gf4acdda757e2.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/BBlight_6_jpg.rf.08107054711260dca8608ddda61a4f16.jpg",
+    "sha256": "83c21044afc22e6ee478f460bd19fda61fffc008b6eddcf74e84f6450a8cb4b4",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gfddd51e105b4",
+    "original_path": "original/Gfddd51e105b4.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/p-94-_png0new_png.rf.f6c7a944dd76fcae1c7938e431e95864.jpg",
+    "sha256": "2e7c300001aca92d3e480cc34c96087cb6918bf6abbb98bf30517afdb0ef42c3",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gfde4898ed0e2",
+    "original_path": "original/Gfde4898ed0e2.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/3_jpg.rf.c38ab7a2aaac67443a29d96ea4d9907a.jpg",
+    "sha256": "45dab60373a0e518d0b40e2de39ef3f111ec96e099d14eb02af0a303c27be869",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  },
+  {
+    "image_id": "Gff95c6deb575",
+    "original_path": "original/Gff95c6deb575.jpg",
+    "source_origin": "app",
+    "source_member": "train/images/Blotch_7_jpeg.rf.af9bd3536ea191a8d65445fbd7128b78.jpg",
+    "sha256": "2f31baa4399c6ecef4288ad17738b442a89cb008131643a57864bae0489ee1fd",
+    "attribution": [
+      "Roboflow app-s6u4o/onion-disease-hmx1h-4gvff v1",
+      "Roboflow school-0xa1n/onion-leaf-disease-eh38e v1"
+    ],
+    "license_declared": "CC BY 4.0 in export README; upstream rights unverified"
+  }
+]

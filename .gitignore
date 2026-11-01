@@ -1,0 +1,50 @@
+# Safety net if CEPA is later approved as a monorepo. This does not publish files.
+.idea/
+**/.env
+**/.env.*
+!**/.env.example
+**/.venv/
+**/__pycache__/
+**/*.py[cod]
+**/*.log
+
+# Local archives, generated apps, checkpoints, datasets, and review artifacts.
+/cepa_backend_snapshot.tar.gz
+**/*.apk
+**/*.pt
+**/*.zip
+**/*.tar.gz
+/onionAI project/backups/
+/onionAI project/reports/
+/onionAI project/real_images/
+/onionAI project/runs/
+/onionAI project/weights/
+/onionAI project/Onion detection.v1i.yolov8/
+/onionAI project/Onion Segmentation.v7-full.yolov11/
+/onionAI project/sih dataset/
+/onionAI project/sih_balanced/
+/onionAI project/sih_balanced_v2/
+/onionAI project/cepa_defect_v2/
+/onionAI project/v2_predictions/
+/onionAI project/plant_disease/data/
+/onionAI project/plant_disease/curation/
+
+# Flutter-generated output and machine-local configuration.
+/Frontend/cepa/build/
+/Frontend/cepa/android/build/
+/Frontend/cepa/test/failures/
+/Frontend/cepa/.dart_tool/
+/Frontend/cepa/tmp/
+/Frontend/cepa/android/key.properties
+/Frontend/cepa/android/app/google-services.json
+/Frontend/Document/
+/Frontend/UI_Ref_Images/
+/Frontend/cepa/test_image.jpg
+/onionAI project/test_image.jpg
+/onionAI project/onion_result.json
+/migration/LOCAL_INVENTORY.csv
+/migration/private/
+**/*.jks
+**/*.keystore
+**/*.p12
+**/*.pem

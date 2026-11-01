@@ -1,0 +1,124 @@
+{
+  "processed_unique_groups": 955,
+  "processed_review_rows": 1035,
+  "group_suggestion_counts": {
+    "Likely usable": 360,
+    "Requires human verification": 328,
+    "Reject candidate": 9,
+    "Needs correction": 258
+  },
+  "row_suggestion_counts": {
+    "Likely usable": 366,
+    "Requires human verification": 402,
+    "Reject candidate": 9,
+    "Needs correction": 258
+  },
+  "focused_human_review_groups": 156,
+  "focused_human_review_rows": 182,
+  "deferred_review_groups": 445,
+  "deferred_review_rows": 487,
+  "eventual_human_verification_groups": 595,
+  "class_wise": {
+    "Botrytis Leaf Blight": {
+      "total_rows": 70,
+      "likely_usable": 43,
+      "needs_correction": 0,
+      "reject_candidate": 0,
+      "focused_human_rows": 27,
+      "human_verification_rows": 27
+    },
+    "Downy Mildew": {
+      "total_rows": 54,
+      "likely_usable": 20,
+      "needs_correction": 0,
+      "reject_candidate": 3,
+      "focused_human_rows": 34,
+      "human_verification_rows": 34
+    },
+    "Healthy": {
+      "total_rows": 131,
+      "likely_usable": 0,
+      "needs_correction": 0,
+      "reject_candidate": 0,
+      "focused_human_rows": 10,
+      "human_verification_rows": 131
+    },
+    "Purple Blotch": {
+      "total_rows": 256,
+      "likely_usable": 184,
+      "needs_correction": 32,
+      "reject_candidate": 0,
+      "focused_human_rows": 48,
+      "human_verification_rows": 72
+    },
+    "Purple Blotch; Stemphylium Leaf Blight": {
+      "total_rows": 1,
+      "likely_usable": 0,
+      "needs_correction": 1,
+      "reject_candidate": 0,
+      "focused_human_rows": 0,
+      "human_verification_rows": 1
+    },
+    "Rust": {
+      "total_rows": 69,
+      "likely_usable": 0,
+      "needs_correction": 0,
+      "reject_candidate": 0,
+      "focused_human_rows": 1,
+      "human_verification_rows": 69
+    },
+    "Stemphylium Leaf Blight": {
+      "total_rows": 211,
+      "likely_usable": 119,
+      "needs_correction": 42,
+      "reject_candidate": 6,
+      "focused_human_rows": 56,
+      "human_verification_rows": 92
+    },
+    "Unlabelled / empty": {
+      "total_rows": 183,
+      "likely_usable": 0,
+      "needs_correction": 183,
+      "reject_candidate": 0,
+      "focused_human_rows": 0,
+      "human_verification_rows": 183
+    },
+    "Xanthomonas Leaf Blight": {
+      "total_rows": 60,
+      "likely_usable": 0,
+      "needs_correction": 0,
+      "reject_candidate": 0,
+      "focused_human_rows": 6,
+      "human_verification_rows": 60
+    }
+  },
+  "issue_group_counts": {
+    "empty_label": 208,
+    "conflicting_class_assignments": 26,
+    "minor_coordinate_overflow": 226,
+    "small_box": 238,
+    "low_resolution": 215,
+    "same_class_overlap": 200,
+    "symptoms_may_be_unclear": 301,
+    "blur_proxy": 147,
+    "polygon_annotation_rows": 83,
+    "large_box": 134,
+    "very_high_same_class_overlap": 24,
+    "poor_illumination_proxy": 29,
+    "severe_image_quality_proxy": 17,
+    "mixed_detection_polygon_format": 16,
+    "near_duplicate_same_class_boxes": 1,
+    "background_like_box_proxy": 11,
+    "dense_annotation_pattern": 82,
+    "low_contrast_proxy": 7
+  },
+  "human_decisions_preserved": {
+    "blank": 1034,
+    "Approved": 1
+  },
+  "source_zip_sha256": {
+    "app_onion_disease.zip": "a844d7486a5e9213aaa30d303cee207be9ea66a5988a376b1bd71b069250e077",
+    "school_onion_disease.zip": "82636bfbd50485d73237a3490adfd349b3938fc9023fd7501c5af8ea83934a73"
+  },
+  "threshold_version": 1
+}

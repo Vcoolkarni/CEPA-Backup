@@ -1,0 +1,24 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+*.pt
+*.zip
+*.tar.gz
+backups/
+reports/
+real_images/
+runs/
+weights/
+Onion detection.v1i.yolov8/
+Onion Segmentation.v7-full.yolov11/
+sih dataset/
+sih_balanced/
+sih_balanced_v2/
+cepa_defect_v2/
+v2_predictions/
+plant_disease/data/
+plant_disease/curation/

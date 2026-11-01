@@ -1,0 +1,29 @@
+{
+  "source_rows": 815,
+  "distinct_groups": 812,
+  "sift_verified_pairs": 3,
+  "held_conflict_groups": 0,
+  "verified_duplicate_row_pairs": [
+    [
+      562,
+      789
+    ],
+    [
+      596,
+      799
+    ],
+    [
+      627,
+      652
+    ]
+  ],
+  "canonical_split_label_counts": {
+    "test:healthy": 64,
+    "test:source_labelled_diseased": 58,
+    "train:healthy": 298,
+    "train:source_labelled_diseased": 270,
+    "val:healthy": 64,
+    "val:source_labelled_diseased": 58
+  },
+  "caveat": "Internal source-group-disjoint experiment only; no independent field-site test provenance."
+}

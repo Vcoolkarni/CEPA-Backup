@@ -1,0 +1,66 @@
+{
+  "status": "STRUCTURAL_CHECKS_PASSED",
+  "training_ready": false,
+  "expert_confirmed_usable_unique": 0,
+  "manifest_groups": 955,
+  "decision_rows": 1035,
+  "provisional_groups": 188,
+  "split_counts": {
+    "test": 19,
+    "train": 151,
+    "val": 18
+  },
+  "class_split_counts": {
+    "Botrytis Leaf Blight": {
+      "train": 8,
+      "val": 1,
+      "test": 2
+    },
+    "Downy Mildew": {
+      "train": 1
+    },
+    "Purple Blotch": {
+      "train": 82,
+      "test": 7,
+      "val": 9
+    },
+    "Stemphylium Leaf Blight": {
+      "test": 10,
+      "train": 62,
+      "val": 8
+    }
+  },
+  "quality_flag_counts": {
+    "polygon_annotation_rows": 83,
+    "minor_coordinate_overflow": 226,
+    "same_class_overlap": 200,
+    "small_box": 238,
+    "empty_label": 208,
+    "low_resolution": 215,
+    "symptoms_may_be_unclear": 301,
+    "poor_illumination_proxy": 29,
+    "blur_proxy": 147,
+    "large_box": 134,
+    "dense_annotation_pattern": 82,
+    "mixed_detection_polygon_format": 16,
+    "conflicting_class_assignments": 26,
+    "background_like_box_proxy": 11,
+    "very_high_same_class_overlap": 24,
+    "near_duplicate_same_class_boxes": 1,
+    "low_contrast_proxy": 7,
+    "severe_image_quality_proxy": 17
+  },
+  "cross_split_phash_candidates": 2,
+  "cross_split_sift_verified_pairs": [],
+  "errors": [],
+  "warnings": [
+    "Downy Mildew has no provisional validation and/or test example",
+    "At least one priority class has fewer than 20 staged groups"
+  ],
+  "blocking_training_gates": [
+    "No expert-confirmed disease identities or full-box completeness review",
+    "Upstream image rights and capture-session provenance unverified",
+    "Target of 1500 usable distinct originals not met",
+    "Severe class imbalance in provisional staging"
+  ]
+}
